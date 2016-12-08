@@ -37,26 +37,26 @@ CIVL-2000
 - The character + following denotes that any course of the same major but with a greater or equal number will be accepted.
 	- For example, the following says either CSCI-1100 must be taken, or a 2000 or higher level CS course must be taken
 ```
-		CSCI-1100||CSCI-2000+
+CSCI-1100||CSCI-2000+
 ```
 - The next keyword is @<A number>:<Which concentration>. Thus means that there must be <the number> courses in the concentration given. 
 	- For example, the following says 3 courses are required in concentration A, and 4 in ANY concentration.
 ```
-		@3:A
-		@4:*
+@3:A
+@4:*
 ```
 - The @ symbol indicates to the algorithm that a group of classes can be considered for this requirement.
 	- Another example:
 ```
-		@2:LITR
+@2:LITR
 ```
 - The above line indicates that a student must take 2 classes that are located in LITR.txt, which is displayed here:
 ```
-		LITR-2110
-		LITR-2450
-		LITR-2770
-		LITR-4150
-		LITR-4160
+LITR-2110
+LITR-2450
+LITR-2770
+LITR-4150
+LITR-4160
 ```
 - The # symbol indicates that this class is not used to fill just one requirement.  
 	- For example, the classes that fulfill the Comm-Intensive requirement can also be used to fill the HASS options and the CS Options.
@@ -64,7 +64,7 @@ CIVL-2000
 - Another symbol is !.  Much like in logic, this character indicates that the following class cannot be used to fulfill the requirement.
 	- For example:
 ```
-		CSCI-2000+||!CSCI-2300
+CSCI-2000+||!CSCI-2300
 ```
 - This file will call on MATH-None.txt and CSCI-None.txt to make sure each of their separate requirements are fulfilled, including free electives.
 
@@ -72,10 +72,19 @@ CIVL-2000
 	- Comments must be on their own line.
 	- For example, the following is valid:
 ```
-		// This is all ok to type.
-		//Note however, there may be NO white space before the //
-		//The slashes must be the first and second characters of the line!
-		CSCI-1000 // This is not ok to have
+// This is all ok to type.
+//Note however, there may be NO white space before the //
+//The slashes must be the first and second characters of the line!
+CSCI-1000 // This is not ok to have
+```
+
+- There are three sections in each file. The first is main requirements. The second, denoted by a line with the following text, is for HASS requirements.
+```
+// HASS Requirement
+```
+-Finally the last section, order matters, is for free electives. It's start is denoted by the following line:
+```
+// FREE ELECTIVES
 ```
 
 #How the GUI looks:
