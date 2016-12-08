@@ -26,7 +26,14 @@ CSCI-2300
 CSCI-2500
 ```
 - It is important to note that each file MUST end with a newline character. Furthermore, there is no white space anywhere else in the file.
-
+- There are three sections in each file. The first is main requirements. The second, denoted by a line with the following text, is for HASS requirements.
+```
+// HASS Requirement
+```
+-Finally the last section, order does matter, is for free electives. It's start is denoted by the following line:
+```
+// FREE ELECTIVES
+```
 ##Special characters
 - The operator || is used as a delimiter to specify that either of these courses must be taken.
 	- For example, to show that a student must take either CIVL-1000 or CIVL-1010, as well as CIVL-2000:
@@ -78,14 +85,6 @@ CSCI-2000+||!CSCI-2300
 CSCI-1000 // This is not ok to have
 ```
 
-- There are three sections in each file. The first is main requirements. The second, denoted by a line with the following text, is for HASS requirements.
-```
-// HASS Requirement
-```
--Finally the last section, order matters, is for free electives. It's start is denoted by the following line:
-```
-// FREE ELECTIVES
-```
 
 #How the GUI looks:
 
