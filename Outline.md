@@ -30,7 +30,7 @@ CSCI-2500
 ```
 // HASS Requirement
 ```
--Finally the last section, order does matter, is for free electives. It's of the following form, where A is the number of free credits:
+- Finally, the last section, order does matter, is for free electives. It's of the following form, where A is the number of free credits needed
 ```
 // FREE ELECTIVES
 $A
