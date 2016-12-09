@@ -2,8 +2,9 @@
 
 ##Known issues
 - There is a bug in the code that sometimes causes the algorithm to crash.
-- CSCI/MATH refuses to recognize CSCI-1200, data structures, as a taken
-- Math Options priority over free credits have yet to be perfected.
+- When no free electives are needed, it will just print $\<Number total free credits needed\>
+	- It does however no longer tell you that you are lacking in free credits. This is just a display issue.
+- HASS depth requirement does not always work.
 - Capstone courses do not always get accepted.
 
 ##Possible issues
