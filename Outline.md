@@ -17,7 +17,7 @@ std::pair< std::map<std::string, std::string>, std::map<std::string, std::string
 #The language the algorithm will read:
 - This language is a simple language used to list files, and list the option to substitute those files.
 - Classes are denoted as \<Major\>-\<Course number\>
-- Every line in this file is added together to make a large condition statement.
+- Every line in a file in the Majors folder added together to make a large condition statement.
 	- For example, the following denotes that each of these courses has/must be taken (depending on which file it is in)
 ```
 CSCI-1100
@@ -25,6 +25,7 @@ CSCI-1200
 CSCI-2300
 CSCI-2500
 ```
+- Every line in a file in the Concentrations folder is or-ed together however.
 - It is important to note that each file __must__ end with a newline character. Furthermore, there is no white space anywhere else in the file.
 - There are three sections in each file. The first is main requirements. The second, denoted by a line with the following text, is for HASS requirements.
 ```
@@ -47,7 +48,7 @@ CIVL-2000
 ```
 CSCI-1100||CSCI-2000+
 ```
-- The next keyword is @<A number>:<Which concentration>. Thus means that there must be <the number> courses in the concentration given. 
+- The next symbol is @<A number>:<Which concentration>. Thus means that there must be <the number> courses in the concentration given. 
 	- For example, the following says 3 courses are required in concentration A, and 4 in ANY concentration.
 ```
 @3:A
@@ -70,13 +71,13 @@ LITR-4160
 	- For example, the classes that fulfill the Comm-Intensive requirement can also be used to fill the HASS options and the CS Options.
 
 - Another symbol is !.  Much like in logic, this character indicates that the following class cannot be used to fulfill the requirement.
-	- For example:
+	- For example, the following statement says three CS options are needed along with either a 2000 level CS course or one of the CS options must not be CSCI-2300
 ```
-CSCI-2000+||!CSCI-2300
+@3:Option_1&&(CSCI-2000+||!CSCI-2300)
 ```
-- This file will call on MATH-None.txt and CSCI-None.txt to make sure each of their separate requirements are fulfilled, including free electives.
 
-- The last keyword allowed is //. This is a comment indicator. Anything written after it up until the next new line will be ignored.
+- The next symbols are ( and ). These were used above, and indicate precedence.
+- The last special symbol allowed is //. This is a comment indicator. Anything written after it up until the next new line will be ignored.
 	- Comments must be on their own line.
 	- For example, the following is valid:
 ```
@@ -86,6 +87,12 @@ CSCI-2000+||!CSCI-2300
 CSCI-1000 // This is not ok to have
 ```
 
+###Precedence
+- The @ symbol should be used before the # symbol if the two are being used in conjunction
+	- For example, the following says one theory or algorithm course, but it could be something you had already taken
+```
+@#3:Theory_Alg
+```
 
 #How the GUI looks:
 
