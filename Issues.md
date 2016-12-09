@@ -1,6 +1,7 @@
 #Issues
 
 ##Known issues
+- HASS depth requirement and 4000 level requirement don't always work.
 - Capstone courses do not always get accepted.
 
 ##Possible issues
