@@ -1,7 +1,6 @@
 #Issues
 
 ##Known issues
-- There is a bug in the code that sometimes causes the algorithm to crash.
 - When no free electives are needed, it will just print $\<Number total free credits needed\>
 	- It does however no longer tell you that you are lacking in free credits. This is just a display issue.
 - HASS depth requirement does not always work.
