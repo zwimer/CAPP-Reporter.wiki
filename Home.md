@@ -1,6 +1,6 @@
 #Welcome to the CAPP-Reporter wiki!
 
-![Example 1](https://github.com/foxe2/CAPP-Reporter/blob/master/WikiFiles/Example1.png)
+![Example 1](https://github.com/zwimer/CAPP-Reporter/blob/master/WikiFiles/Example1.png)
 
 Are you an RPI **dual** major? Have you ever noticed that if you try to view your CAPP report on SIS you only get the CAPP report for your *primary* major? We have, and that is why we are creating CAPP Reporter!
 
@@ -24,7 +24,7 @@ First, cd into the directory you would like to install this application in
 
 Then git clone this repository
 ```bash
-git clone https://github.com/foxe2/CAPP-Reporter
+git clone https://github.com/zwimer/CAPP-Reporter
 ```
 
 Create your build directory as follows
