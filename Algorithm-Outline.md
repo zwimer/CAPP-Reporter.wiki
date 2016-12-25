@@ -10,10 +10,10 @@
 ```
 std::vector< std::vector<std::string> >
 ```
--Each element in the vector will be a requirement vector
--Each requirement vector will contain a list of OR sub requirements
--This means that if there is a required class the size of that element vector will be 1
--Something such as CSCI-4000+ will be stored as such and any 4000 level CSCI course will satisfy it
+- Each element in the vector will be a requirement vector
+- Each requirement vector will contain a list of OR sub requirements
+- This means that if there is a required class the size of that element vector will be 1
+- Something such as CSCI-4000+ will be stored as such and any 4000 level CSCI course will satisfy it
 
 ##Data structure for Courses Taken: 
 ```
